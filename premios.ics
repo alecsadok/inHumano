@@ -475,21 +475,26 @@ DTEND;VALUE=DATE:20261215
 END:VEVENT
 BEGIN:VEVENT
 UID:iheart-radio-jingle-ball-2026@inhumano.github.io
-DTSTAMP:20261127T111430Z
+DTSTAMP:20261205T073700Z
 SUMMARY:iHeartRadio Jingle Ball 2026 — Especial televisivo
 LOCATION:Estados Unidos
-DESCRIPTION:Canal/Streaming: ABC\nFuente (evento): https://www.detpress.com
- /abc/pressrelease/abc-decks-the-halls-with-festive-holiday-programming-for
- -2026/\nFuente (transmisión): https://abc.com/news/991c57c5-6bf2-40ee-bcc
- a-62ee975adbaa/category/1138628\nEspecial televisivo del tour navideño iH
- eartRadio Jingle Ball.\nCartel anunciado: Olivia Rodrigo\, Hilary Duff\, J
- onas Brothers\, SOMBR\, Charlie Puth\, KATSEYE y RAYE\, entre otros.\nEmis
- ión confirmada por ABC para el 17 de diciembre\; no se publicaron horario
- s individuales de actuaciones.\nHora Argentina: 17/12 22:00–18/12 00:00 
- (UTC-3)
+DESCRIPTION:Canal/Streaming: ABC / Hulu (18/12) / Disney+ (18/12) / VOD (18
+ /12)\nFuente (evento): https://www.iheartmedia.com/press/iheartmedia-rings
+ -holiday-season-iconic-2026-national-iheartradio-jingle-ball-tour-presente
+ d\nFuente (transmisión): https://abc.com/news/991c57c5-6bf2-40ee-bcca-62e
+ e975adbaa/category/1138628\nEspecial televisivo del tour navideño iHeartR
+ adio Jingle Ball\, con paradas en nueve ciudades entre el 1 y el 17 de dic
+ iembre.\nCartel anunciado: Olivia Rodrigo\, Hilary Duff\, Jonas Brothers\,
+  SOMBR\, Charlie Puth\, KATSEYE\, RAYE\, Alex Warren\, OneRepublic\, Ludac
+ ris y Teddy Swims\, entre otros\; los lineups varían por ciudad.\nABC con
+ firmó la emisión el jueves 17 de diciembre\, de 20:00 a 22:00 ET/PT (22:
+ 00 a 00:00 en Argentina\, UTC-3). iHeartMedia confirmó disponibilidad al 
+ día siguiente en Hulu\, Disney+ y VOD.\nHora Argentina: 17/12 22:00–18/
+ 12 00:00 (UTC-3)
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261217T220000
 DTEND;TZID=America/Argentina/Buenos_Aires:20261218T000000
 END:VEVENT
+
 BEGIN:VEVENT
 UID:light-of-christmas-2026@inhumano.github.io
 DTSTAMP:20261127T111430Z
@@ -1109,5 +1114,28 @@ DESCRIPTION:Canal/Streaming: NBC\nFuente (evento): https://www.nbcuniversal
  C-3)
 DTSTART;TZID=America/Argentina/Buenos_Aires:20270101T003000
 DTEND;TZID=America/Argentina/Buenos_Aires:20270101T023000
+END:VEVENT
+BEGIN:VEVENT
+UID:cnn-heroes-2026@inhumano.github.io
+DTSTAMP:20261205T073700Z
+SUMMARY:20th Annual CNN Heroes: An All-Star Tribute 2026
+LOCATION:Estados Unidos
+DESCRIPTION:Canal/Streaming: CNN / CNN International / CNN en Español / CN
+ N All Access / CNN.com y apps (suscriptores)\nFuente (evento): https://cnn
+ pressroom.blogs.cnn.com/2026/11/25/miley-cyrus-to-make-a-special-guest-app
+ earance-jon-bon-jovi-wynonna-judd-edward-norton-kelly-ripa-mark-consuelos-
+ and-more-to-present-honors-at-the-20th-annual-cnn-heroes-all-star-tribute/
+ \nFuente (información adicional): https://cnnpressroom.blogs.cnn.com/2026
+ /10/28/top-5-cnn-heroes-to-be-honored-at-the-20th-annual-cnn-heroes-an-all
+ -star-tribute-hosted-by-anderson-cooper-and-laura-coates/amp/\nPremios esp
+ eciales: CNN Heroes Legacy Award — Dolly Parton\nConducción confirmada:
+  Anderson Cooper\; Laura Coates\nPresentadores confirmados: Jon Bon Jovi\;
+  Wynonna Judd\; Edward Norton\; Kelly Ripa\; Mark Consuelos\nPerformers co
+ nfirmados: Miley Cyrus (aparición especial\; acepta el premio en nombre d
+ e la familia Parton)\nTributo anual en su 20.ª edición\; se anunciará e
+ l CNN Hero of the Year 2026.\nTransmisión confirmada el sábado 5 de dici
+ embre a las 20:00 ET/PT\; en Argentina comienza el domingo 6 de diciembre 
+ a la 01:00 (UTC-3).\nHora Argentina: 06/12 01:00 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261206T010000
 END:VEVENT
 END:VCALENDAR

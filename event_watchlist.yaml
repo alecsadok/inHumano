@@ -746,3 +746,18 @@ watchlist:
     broadcast:
       tv: []
       streaming: []
+
+  - id: cnn_heroes
+    name: "CNN Heroes: An All-Star Tribute"
+    kind: awards
+    status: active
+    requires_edition_broadcast_confirmation: true
+    sources:
+      - type: official_homepage
+        url: "https://cnnpressroom.blogs.cnn.com/"
+      - type: official_event_announcement
+        url: "https://cnnpressroom.blogs.cnn.com/2026/11/25/miley-cyrus-to-make-a-special-guest-appearance-jon-bon-jovi-wynonna-judd-edward-norton-kelly-ripa-mark-consuelos-and-more-to-present-honors-at-the-20th-annual-cnn-heroes-all-star-tribute/"
+    tz_local: "America/New_York"
+    broadcast:
+      tv: ["CNN", "CNN International", "CNN en Español"]
+      streaming: ["CNN All Access / CNN.com y apps (suscriptores)"]
