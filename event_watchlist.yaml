@@ -761,3 +761,103 @@ watchlist:
     broadcast:
       tv: ["CNN", "CNN International", "CNN en Español"]
       streaming: ["CNN All Access / CNN.com y apps (suscriptores)"]
+
+
+  - id: brazil_multishow
+    name: "Prêmio Multishow"
+    kind: awards
+    status: active
+    sources:
+      - type: official_editorial
+        url: "https://gshow.globo.com/multishow/premio-multishow/2026/"
+      - type: official_broadcast_schedule
+        url: "https://redeglobo.globo.com/redebahia/noticia/premio-multishow-2026-horario-programacao-e-onde-assistir-ao-vivo.ghtml"
+    tz_local: "America/Sao_Paulo"
+    broadcast:
+      tv: ["TV Globo", "Multishow"]
+      streaming: ["Globoplay"]
+
+  - id: wme_awards
+    name: "WME Awards"
+    kind: awards
+    status: active
+    sources:
+      - type: organizer_or_media_partner
+        url: "https://billboard.com.br/wme-awards-2026-indicadas/"
+    tz_local: "America/Sao_Paulo"
+    default_start_local: null
+    broadcast:
+      tv: []
+      streaming: ["Billboard Brasil (YouTube)"]
+
+  - id: tiktok_awards_brasil
+    name: "TikTok Awards Brasil"
+    kind: awards
+    status: active
+    sources:
+      - type: official_newsroom
+        url: "https://newsroom.tiktok.com/tiktok-awards-2026-conhea-os-indicados-e-atraes-da-premiao?lang=pt-BR"
+    tz_local: "America/Sao_Paulo"
+    broadcast:
+      tv: []
+      streaming: ["TikTok Brasil (@TikTokBrasil)"]
+
+  - id: premio_brasil_olimpico
+    name: "Prêmio Brasil Olímpico"
+    kind: awards
+    status: active
+    sources:
+      - type: official_organizer
+        url: "https://www.cob.org.br/comunicacao/noticias/time-brasil-tv-transmite-ao-vivo-o-premio-brasil-olimpico-2026-direto-da-cidade-das-artes-no-rio-de-janeiro"
+    tz_local: "America/Sao_Paulo"
+    broadcast:
+      tv: ["SporTV 3"]
+      streaming: ["Time Brasil TV (YouTube)"]
+
+  - id: espn_bola_de_prata
+    name: "ESPN Bola de Prata"
+    kind: awards
+    status: active
+    sources:
+      - type: official_broadcaster
+        url: "https://brazil.espnpressroom.com/press-releases/2026/11/zico-cafu-e-mais-espn-bola-de-prata-tera-presenca-de-lendas-do-futebol-brasileiro/"
+    tz_local: "America/Sao_Paulo"
+    broadcast:
+      tv: ["ESPN"]
+      streaming: ["Disney+ Premium"]
+
+  - id: premio_futebol_brasil
+    name: "Prêmio Futebol do Brasil"
+    kind: awards
+    status: active
+    sources:
+      - type: official_organizer
+        url: "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino-a1/a/onde-assistir-premio-futebol-do-brasil-sera-transmitido-ao-vivo-pela-cbf-tv"
+    tz_local: "America/Sao_Paulo"
+    broadcast:
+      tv: []
+      streaming: ["CBF TV (YouTube)"]
+
+  - id: tv_brasil_petrobras_para_elas
+    name: "Prêmio TV Brasil Petrobras Para Elas"
+    kind: awards
+    status: active
+    sources:
+      - type: official_organizer
+        url: "https://agencia.petrobras.com.br/w/institucional/cerim%C3%B4nia-do-pr%C3%AAmio-tv-brasil-petrobras-para-elas-ser%C3%A1-transmitida-ao-vivo-pela-tv-brasil"
+    tz_local: "America/Sao_Paulo"
+    broadcast:
+      tv: ["TV Brasil"]
+      streaming: ["TV Brasil (YouTube)"]
+
+  - id: cabore
+    name: "Caboré"
+    kind: awards
+    status: active
+    sources:
+      - type: official_event_page
+        url: "https://www.meioemensagem.com.br/cabore/cerimonia-de-premiacao"
+    tz_local: "America/Sao_Paulo"
+    broadcast:
+      tv: []
+      streaming: ["Transmissão oficial gratuita"]

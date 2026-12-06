@@ -1,7 +1,7 @@
 {
   "calendar_year": 2027,
   "timezone": "America/Argentina/Buenos_Aires",
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-06",
   "events": [
     {
       "id": "critics-choice-2026",
@@ -2124,6 +2124,174 @@
       "notes": [
         "Tributo anual en su 20.ª edición; se anunciará el CNN Hero of the Year 2026.",
         "Transmisión confirmada el sábado 5 de diciembre a las 20:00 ET/PT; en Argentina comienza el domingo 6 de diciembre a la 01:00 (UTC-3)."
+      ]
+    },
+    {
+      "id": "tiktok-awards-2026",
+      "title": "TikTok Awards Brasil 2026",
+      "date": "2026-12-01",
+      "start_local": "19:00",
+      "tz_local": "America/Sao_Paulo",
+      "location": "São Paulo, Brasil",
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "TikTok Brasil (@TikTokBrasil) — transmissão ao vivo"
+        ]
+      },
+      "event_url": "https://newsroom.tiktok.com/tiktok-awards-2026-conhea-os-indicados-e-atraes-da-premiao?lang=pt-BR",
+      "notes": [
+        "Sexta edição da premiação de criadores e cultura digital, apresentada por Ana Paula Renault, Pedro Bonvivant e Gabb.",
+        "A transmissão ao vivo começou às 19:00 com tapete vermelho; a cerimônia foi exibida a partir das 20:00 (horário de Brasília).",
+        "Atrações musicais confirmadas: Lauana Prado, Marina Sena, DJ Japa NK, MC JVila, MC Meno K e MC GP."
+      ]
+    },
+    {
+      "id": "cabore-2026",
+      "title": "Caboré 2026 — Cerimônia de Premiação",
+      "date": "2026-12-02",
+      "start_local": "22:30",
+      "tz_local": "America/Sao_Paulo",
+      "location": "Vibra São Paulo, São Paulo, Brasil",
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "Transmissão oficial gratuita do Caboré"
+        ]
+      },
+      "event_url": "https://www.meioemensagem.com.br/cabore/cerimonia-de-premiacao",
+      "notes": [
+        "Premiação anual de destaque da indústria brasileira de comunicação, marketing e mídia.",
+        "Cerimônia de premiação transmitida ao vivo e gratuitamente a partir das 22:30 (horário de Brasília)."
+      ]
+    },
+    {
+      "id": "premio-brasil-olimpico-2026",
+      "title": "Prêmio Brasil Olímpico 2026 — Cerimônia",
+      "date": "2026-12-02",
+      "start_local": "18:30",
+      "tz_local": "America/Sao_Paulo",
+      "location": "Cidade das Artes, Rio de Janeiro, Brasil",
+      "broadcast": {
+        "tv": [
+          "SporTV 3"
+        ],
+        "streaming": [
+          "Time Brasil TV (YouTube)",
+          "ge tv (YouTube)"
+        ]
+      },
+      "event_url": "https://www.cob.org.br/comunicacao/noticias/time-brasil-tv-transmite-ao-vivo-o-premio-brasil-olimpico-2026-direto-da-cidade-das-artes-no-rio-de-janeiro",
+      "notes": [
+        "Principal premiação anual do esporte olímpico brasileiro, organizada pelo Comitê Olímpico do Brasil.",
+        "A cobertura ao vivo começou às 18:00; início da cerimônia anunciado para 18:30 (horário de Brasília).",
+        "Entre os destaques estavam Rebeca Andrade, Maria Clara Pacheco, Alison dos Santos, Hugo Calderano, Lucas Pinheiro Braathen e a homenagem a Magic Paula."
+      ]
+    },
+    {
+      "id": "espn-bola-de-prata-2026",
+      "title": "ESPN Bola de Prata 2026 — Cerimônia",
+      "date": "2026-12-03",
+      "start_local": "12:00",
+      "tz_local": "America/Sao_Paulo",
+      "location": "Quanta, São Paulo, Brasil",
+      "broadcast": {
+        "tv": [
+          "ESPN"
+        ],
+        "streaming": [
+          "Disney+ Premium"
+        ]
+      },
+      "event_url": "https://brazil.espnpressroom.com/press-releases/2026/11/zico-cafu-e-mais-espn-bola-de-prata-tera-presenca-de-lendas-do-futebol-brasileiro/",
+      "notes": [
+        "Premiação tradicional do futebol brasileiro, reconhecendo os melhores jogadores e jogadoras do Brasileirão.",
+        "Transmissão ao vivo pela ESPN e pelo plano Premium do Disney+ a partir das 12:00 (horário de Brasília).",
+        "Personalidades confirmadas: Zico, Cafu, Mauro Silva, Roseli de Belo, Formiga e Pretinha; apresentação de Felipe Andreoli e Rafa Brites."
+      ]
+    },
+    {
+      "id": "premio-futebol-do-brasil-2026",
+      "title": "Prêmio Futebol do Brasil 2026 — Cerimônia",
+      "date": "2026-12-03",
+      "start_local": "20:00",
+      "tz_local": "America/Sao_Paulo",
+      "location": "Hotel Unique, São Paulo, Brasil",
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "CBF TV (YouTube)"
+        ]
+      },
+      "event_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino-a1/a/onde-assistir-premio-futebol-do-brasil-sera-transmitido-ao-vivo-pela-cbf-tv",
+      "notes": [
+        "Premiação da Confederação Brasileira de Futebol para os destaques do Brasileirão Série A masculino e do Brasileirão Feminino A1.",
+        "Cerimônia às 20:00 (horário de Brasília), com transmissão ao vivo pela CBF TV e cobertura nos canais oficiais da entidade."
+      ]
+    },
+    {
+      "id": "premio-tv-brasil-petrobras-para-elas-2026",
+      "title": "Prêmio TV Brasil Petrobras Para Elas 2026 — Cerimônia",
+      "date": "2026-11-15",
+      "start_local": "19:00",
+      "tz_local": "America/Sao_Paulo",
+      "location": "Museu do Futebol, São Paulo, Brasil",
+      "broadcast": {
+        "tv": [
+          "TV Brasil"
+        ],
+        "streaming": [
+          "TV Brasil (YouTube)"
+        ]
+      },
+      "event_url": "https://agencia.petrobras.com.br/w/institucional/cerim%C3%B4nia-do-pr%C3%AAmio-tv-brasil-petrobras-para-elas-ser%C3%A1-transmitida-ao-vivo-pela-tv-brasil",
+      "notes": [
+        "Primeira edição da premiação nacional dedicada exclusivamente ao futebol feminino brasileiro.",
+        "Transmissão ao vivo começou às 19:00 com pré-evento; cerimônia de entrega dos prêmios a partir das 20:00 (horário de Brasília).",
+        "Apresentação de Cissa Guimarães; categorias técnicas, voto popular e homenagem às pioneiras do futebol feminino."
+      ]
+    },
+    {
+      "id": "premio-multishow-2026",
+      "title": "Prêmio Multishow 2026 — Cerimônia",
+      "date": "2026-12-09",
+      "start_local": "22:45",
+      "tz_local": "America/Sao_Paulo",
+      "location": "Rio de Janeiro, Brasil",
+      "broadcast": {
+        "tv": [
+          "TV Globo",
+          "Multishow"
+        ],
+        "streaming": [
+          "Globoplay (transmissão ao vivo, aberta a não assinantes)"
+        ]
+      },
+      "event_url": "https://redeglobo.globo.com/redebahia/noticia/premio-multishow-2026-horario-programacao-e-onde-assistir-ao-vivo.ghtml",
+      "notes": [
+        "33.ª edição da principal premiação musical brasileira, apresentada por Tadeu Schmidt e Kenya Sade.",
+        "Programação ao vivo: Esquenta TVZ às 21:00; tapete vermelho às 22:00; cerimônia principal às 22:45 (horário de Brasília, UTC-3).",
+        "Abertura com Anitta, Liniker e Mart’nália; homenagens a Alceu Valença; apresentações de Jão, Chitãozinho & Xororó, Pedro Sampaio, Melody, Duquesa, Elba Ramalho, Geraldo Azevedo, João Gomes, Mestrinho e outros."
+      ]
+    },
+    {
+      "id": "wme-awards-2026",
+      "title": "WME Awards 2026 — 10.ª edição",
+      "date": "2026-12-16",
+      "end_date": "2026-12-17",
+      "tz_local": "America/Sao_Paulo",
+      "location": "BTG Pactual Hall, São Paulo, Brasil",
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "Canal da Billboard Brasil no YouTube — transmissão ao vivo"
+        ]
+      },
+      "event_url": "https://billboard.com.br/wme-awards-2026-indicadas/",
+      "notes": [
+        "Décima edição da premiação dedicada às mulheres da indústria musical brasileira.",
+        "Cerimônia em 16 de dezembro, no BTG Pactual Hall, com transmissão ao vivo pelo canal da Billboard Brasil no YouTube. Horário de início ainda não confirmado; por isso, o calendário registra o dia inteiro.",
+        "Homenageada: Alaíde Costa. Entre as indicadas estão Anitta, Marina Sena, Luísa Sonza, Liniker, Ana Castela, Marisa Monte e Maria Bethânia."
       ]
     }
   ]

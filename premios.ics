@@ -1138,4 +1138,133 @@ DESCRIPTION:Canal/Streaming: CNN / CNN International / CNN en Español / CN
  a la 01:00 (UTC-3).\nHora Argentina: 06/12 01:00 (UTC-3)
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261206T010000
 END:VEVENT
+BEGIN:VEVENT
+UID:tiktok-awards-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:TikTok Awards Brasil 2026
+LOCATION:São Paulo\, Brasil
+DESCRIPTION:Canal/Streaming: TikTok Brasil (@TikTokBrasil) — transmissão
+  ao vivo\nFuente (evento): https://newsroom.tiktok.com/tiktok-awards-2026-
+ conhea-os-indicados-e-atraes-da-premiao?lang=pt-BR\nSexta edição da prem
+ iação de criadores e cultura digital\, apresentada por Ana Paula Renault
+ \, Pedro Bonvivant e Gabb.\nA transmissão ao vivo começou às 19:00 com 
+ tapete vermelho\; a cerimônia foi exibida a partir das 20:00 (horário de
+  Brasília).\nAtrações musicais confirmadas: Lauana Prado\, Marina Sena\
+ , DJ Japa NK\, MC JVila\, MC Meno K e MC GP.\nHora Brasil/Argentina: 2026-
+ 12-01 19:00 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261201T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:cabore-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:Caboré 2026 — Cerimônia de Premiação
+LOCATION:Vibra São Paulo\, São Paulo\, Brasil
+DESCRIPTION:Canal/Streaming: Transmissão oficial gratuita do Caboré\nFuen
+ te (evento): https://www.meioemensagem.com.br/cabore/cerimonia-de-premiaca
+ o\nPremiação anual de destaque da indústria brasileira de comunicação
+ \, marketing e mídia.\nCerimônia de premiação transmitida ao vivo e gr
+ atuitamente a partir das 22:30 (horário de Brasília).\nHora Brasil/Argen
+ tina: 2026-12-02 22:30 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261202T223000
+END:VEVENT
+BEGIN:VEVENT
+UID:premio-brasil-olimpico-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:Prêmio Brasil Olímpico 2026 — Cerimônia
+LOCATION:Cidade das Artes\, Rio de Janeiro\, Brasil
+DESCRIPTION:Canal/Streaming: SporTV 3 / Time Brasil TV (YouTube) / ge tv (Y
+ ouTube)\nFuente (evento): https://www.cob.org.br/comunicacao/noticias/time
+ -brasil-tv-transmite-ao-vivo-o-premio-brasil-olimpico-2026-direto-da-cidad
+ e-das-artes-no-rio-de-janeiro\nPrincipal premiação anual do esporte olí
+ mpico brasileiro\, organizada pelo Comitê Olímpico do Brasil.\nA cobertu
+ ra ao vivo começou às 18:00\; início da cerimônia anunciado para 18:30
+  (horário de Brasília).\nEntre os destaques estavam Rebeca Andrade\, Mar
+ ia Clara Pacheco\, Alison dos Santos\, Hugo Calderano\, Lucas Pinheiro Bra
+ athen e a homenagem a Magic Paula.\nHora Brasil/Argentina: 2026-12-02 18:3
+ 0 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261202T183000
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-bola-de-prata-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:ESPN Bola de Prata 2026 — Cerimônia
+LOCATION:Quanta\, São Paulo\, Brasil
+DESCRIPTION:Canal/Streaming: ESPN / Disney+ Premium\nFuente (evento): https
+ ://brazil.espnpressroom.com/press-releases/2026/11/zico-cafu-e-mais-espn-b
+ ola-de-prata-tera-presenca-de-lendas-do-futebol-brasileiro/\nPremiação t
+ radicional do futebol brasileiro\, reconhecendo os melhores jogadores e jo
+ gadoras do Brasileirão.\nTransmissão ao vivo pela ESPN e pelo plano Prem
+ ium do Disney+ a partir das 12:00 (horário de Brasília).\nPersonalidades
+  confirmadas: Zico\, Cafu\, Mauro Silva\, Roseli de Belo\, Formiga e Preti
+ nha\; apresentação de Felipe Andreoli e Rafa Brites.\nHora Brasil/Argent
+ ina: 2026-12-03 12:00 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261203T120000
+END:VEVENT
+BEGIN:VEVENT
+UID:premio-futebol-do-brasil-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:Prêmio Futebol do Brasil 2026 — Cerimônia
+LOCATION:Hotel Unique\, São Paulo\, Brasil
+DESCRIPTION:Canal/Streaming: CBF TV (YouTube)\nFuente (evento): https://www
+ .cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino-a1/
+ a/onde-assistir-premio-futebol-do-brasil-sera-transmitido-ao-vivo-pela-cbf
+ -tv\nPremiação da Confederação Brasileira de Futebol para os destaques
+  do Brasileirão Série A masculino e do Brasileirão Feminino A1.\nCerim
+ ônia às 20:00 (horário de Brasília)\, com transmissão ao vivo pela CB
+ F TV e cobertura nos canais oficiais da entidade.\nHora Brasil/Argentina: 
+ 2026-12-03 20:00 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261203T200000
+END:VEVENT
+BEGIN:VEVENT
+UID:premio-tv-brasil-petrobras-para-elas-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:Prêmio TV Brasil Petrobras Para Elas 2026 — Cerimônia
+LOCATION:Museu do Futebol\, São Paulo\, Brasil
+DESCRIPTION:Canal/Streaming: TV Brasil / TV Brasil (YouTube)\nFuente (event
+ o): https://agencia.petrobras.com.br/w/institucional/cerim%C3%B4nia-do-pr%
+ C3%AAmio-tv-brasil-petrobras-para-elas-ser%C3%A1-transmitida-ao-vivo-pela-
+ tv-brasil\nPrimeira edição da premiação nacional dedicada exclusivamen
+ te ao futebol feminino brasileiro.\nTransmissão ao vivo começou às 19:0
+ 0 com pré-evento\; cerimônia de entrega dos prêmios a partir das 20:00 
+ (horário de Brasília).\nApresentação de Cissa Guimarães\; categorias 
+ técnicas\, voto popular e homenagem às pioneiras do futebol feminino.\nH
+ ora Brasil/Argentina: 2026-11-15 19:00 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261115T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:premio-multishow-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:Prêmio Multishow 2026 — Cerimônia
+LOCATION:Rio de Janeiro\, Brasil
+DESCRIPTION:Canal/Streaming: TV Globo / Multishow / Globoplay (transmissão
+  ao vivo\, aberta a não assinantes)\nFuente (evento): https://redeglobo.g
+ lobo.com/redebahia/noticia/premio-multishow-2026-horario-programacao-e-ond
+ e-assistir-ao-vivo.ghtml\n33.ª edição da principal premiação musical 
+ brasileira\, apresentada por Tadeu Schmidt e Kenya Sade.\nProgramação ao
+  vivo: Esquenta TVZ às 21:00\; tapete vermelho às 22:00\; cerimônia pri
+ ncipal às 22:45 (horário de Brasília\, UTC-3).\nAbertura com Anitta\, L
+ iniker e Mart’nália\; homenagens a Alceu Valença\; apresentações de 
+ Jão\, Chitãozinho & Xororó\, Pedro Sampaio\, Melody\, Duquesa\, Elba Ra
+ malho\, Geraldo Azevedo\, João Gomes\, Mestrinho e outros.\nHora Brasil/A
+ rgentina: 2026-12-09 22:45 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261209T224500
+END:VEVENT
+BEGIN:VEVENT
+UID:wme-awards-2026@inhumano.github.io
+DTSTAMP:20261206T033700Z
+SUMMARY:WME Awards 2026 — 10.ª edição
+LOCATION:BTG Pactual Hall\, São Paulo\, Brasil
+DESCRIPTION:Canal/Streaming: Canal da Billboard Brasil no YouTube — trans
+ missão ao vivo\nFuente (evento): https://billboard.com.br/wme-awards-2026
+ -indicadas/\nDécima edição da premiação dedicada às mulheres da ind
+ ústria musical brasileira.\nCerimônia em 16 de dezembro\, no BTG Pactual
+  Hall\, com transmissão ao vivo pelo canal da Billboard Brasil no YouTube
+ . Horário de início ainda não confirmado\; por isso\, o calendário reg
+ istra o dia inteiro.\nHomenageada: Alaíde Costa. Entre as indicadas estã
+ o Anitta\, Marina Sena\, Luísa Sonza\, Liniker\, Ana Castela\, Marisa Mon
+ te e Maria Bethânia.\nHora de inicio: no confirmada\; evento de día comp
+ leto.
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+END:VEVENT
 END:VCALENDAR

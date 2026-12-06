@@ -182,3 +182,13 @@ Usar **TV Passport** (https://www.tvpassport.com/tv-listings) y **TitanTV** (htt
 - Registrar el huso horario que corresponde a la estación y a la opción seleccionada en la guía. Para señales estadounidenses East/Eastern, usar `America/New_York`; en diciembre corresponde EST (UTC−5), mientras que durante el horario de verano corresponde EDT (UTC−4).
 - Convertir cada hora con la base IANA/tzdata a `America/Argentina/Buenos_Aires` (UTC−3). No aplicar una diferencia fija durante todo el año ni confundir ET con EST: ET cambia entre EST y EDT.
 - Mantener la fecha local correcta después de la conversión; si el cambio de huso cruza la medianoche, guardar la fecha argentina resultante.
+
+## Premiações brasileiras
+
+- Ampliar a pesquisa para premiações brasileiras de música, entretenimento digital, audiovisual, esporte e cultura que tenham relevância nacional e cerimônia pública ou transmitida.
+- Priorizar fontes oficiais dos organizadores, emissoras, plataformas e parceiros de mídia: Globo/gshow/Multishow, Billboard Brasil/WME, TikTok Newsroom, Comitê Olímpico do Brasil/Time Brasil, ESPN, CBF, TV Brasil/EBC/Petrobras, entre outras.
+- Incluir somente cerimônias com data confirmada e transmissão ao vivo confirmada por TV ou plataforma digital. Uma regra que apenas diga que o evento "poderá" ser transmitido não confirma transmissão; manter como candidato e não publicar.
+- Para eventos no Brasil, usar `America/Sao_Paulo`; atualmente corresponde a UTC−3, igual a Argentina. Ainda assim, registrar o fuso IANA e converter com tzdata.
+- Se a data estiver confirmada, mas o horário não, criar evento de día completo; nunca inferir o horário a partir de edições anteriores ou de horários de votação.
+- Não incluir premiações setoriais de baixo alcance, cerimônias corporativas sem transmissão ou prêmios cujo evento já não tenha confirmação de edição/cerimônia. Avaliar relevância nacional e alcance do talento/público reconhecido.
+- Não confundir a cerimônia de entrega com a votação, anúncio de indicados ou divulgação de vencedores.
