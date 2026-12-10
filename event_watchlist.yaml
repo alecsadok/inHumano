@@ -861,3 +861,29 @@ watchlist:
     broadcast:
       tv: []
       streaming: ["Transmissão oficial gratuita"]
+
+  - id: the_game_awards
+    name: "The Game Awards"
+    kind: live_awards
+    status: active
+    sources:
+      - type: official_watch_page
+        url: "https://thegameawards.com/watch"
+      - type: official_event_page
+        url: "https://thegameawards.com/news/tga-returns-december-10-2026"
+
+  - id: european_film_awards
+    name: "European Film Awards"
+    kind: awards
+    status: active
+    sources:
+      - type: official_ceremony_and_livestream
+        url: "https://www.europeanfilmawards.eu/awards-ceremony/"
+
+  - id: film_independent_spirit_awards
+    name: "Film Independent Spirit Awards"
+    kind: awards
+    status: active
+    sources:
+      - type: official_livestream_and_schedule
+        url: "https://www.filmindependent.org/blog/here-are-the-2027-film-independent-spirit-awards-nominees/"
