@@ -1267,4 +1267,35 @@ DESCRIPTION:Canal/Streaming: Canal da Billboard Brasil no YouTube — trans
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 END:VEVENT
+BEGIN:VEVENT
+UID:the-game-awards-2026@inhumano.github.io
+DTSTAMP:20261209T230000Z
+SUMMARY:The Game Awards 2026 — Ceremonia en vivo
+DESCRIPTION:Canal/Streaming: YouTube Live / Twitch / Disney+ / Prime Video 
+ / TikTok Live\nHora Argentina: 10/12 21:30 (UTC-3)\nLa transmisión oficia
+ l incluye premios\, estrenos mundiales de videojuegos y actuaciones musica
+ les en vivo.\nFuente (evento): https://thegameawards.com/watch
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261210T213000
+END:VEVENT
+BEGIN:VEVENT
+UID:european-film-awards-2027@inhumano.github.io
+DTSTAMP:20261209T230000Z
+SUMMARY:39th European Film Awards 2027 — Ceremonia
+DESCRIPTION:Canal/Streaming: European Film Awards — livestream oficial\nH
+ orario de emisión pendiente de confirmación.\nFuente (evento): https://w
+ ww.europeanfilmawards.eu/awards-ceremony/
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+END:VEVENT
+BEGIN:VEVENT
+UID:film-independent-spirit-awards-2027@inhumano.github.io
+DTSTAMP:20261209T230000Z
+SUMMARY:42nd Film Independent Spirit Awards 2027 — Ceremonia
+DESCRIPTION:Canal/Streaming: Film Independent — YouTube (en vivo)\nHora A
+ rgentina: 06/03 19:00–22:00 (UTC-3)\nConducción: Kate Berlant y John Ea
+ rly.\nFuente (evento): https://www.filmindependent.org/blog/here-are-the-2
+ 027-film-independent-spirit-awards-nominees/
+DTSTART;TZID=America/Argentina/Buenos_Aires:20270306T190000
+DTEND;TZID=America/Argentina/Buenos_Aires:20270306T220000
+END:VEVENT
 END:VCALENDAR
