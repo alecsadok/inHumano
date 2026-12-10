@@ -1,7 +1,7 @@
 {
   "calendar_year": 2027,
   "timezone": "America/Argentina/Buenos_Aires",
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-09",
   "events": [
     {
       "id": "critics-choice-2026",
@@ -2292,6 +2292,69 @@
         "Décima edição da premiação dedicada às mulheres da indústria musical brasileira.",
         "Cerimônia em 16 de dezembro, no BTG Pactual Hall, com transmissão ao vivo pelo canal da Billboard Brasil no YouTube. Horário de início ainda não confirmado; por isso, o calendário registra o dia inteiro.",
         "Homenageada: Alaíde Costa. Entre as indicadas estão Anitta, Marina Sena, Luísa Sonza, Liniker, Ana Castela, Marisa Monte e Maria Bethânia."
+      ]
+    },
+    {
+      "id": "the-game-awards-2026",
+      "title": "The Game Awards 2026 — Ceremonia en vivo",
+      "date": "2026-12-10",
+      "start_local": "19:30",
+      "tz_local": "America/New_York",
+      "duration_minutes": 210,
+      "location": "Peacock Theater, Los Angeles, California, USA",
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "YouTube Live",
+          "Twitch",
+          "Disney+",
+          "Prime Video",
+          "TikTok Live"
+        ]
+      },
+      "event_url": "https://thegameawards.com/watch",
+      "notes": [
+        "La transmisión oficial comienza a las 19:30 ET (21:30 en Argentina, UTC-3). Incluye premios, estrenos mundiales de videojuegos y actuaciones musicales en vivo.",
+        "Fuente oficial de horarios y plataformas: https://thegameawards.com/watch"
+      ]
+    },
+    {
+      "id": "european-film-awards-2027",
+      "title": "39th European Film Awards 2027 — Ceremonia",
+      "date": "2027-01-16",
+      "start_local": null,
+      "tz_local": "Europe/Athens",
+      "location": "Greek National Opera, Stavros Niarchos Foundation Cultural Center, Atenas, Grecia",
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "European Film Awards — livestream oficial"
+        ]
+      },
+      "event_url": "https://www.europeanfilmawards.eu/awards-ceremony/",
+      "notes": [
+        "Ceremonia con transmisión en vivo oficial; horario de emisión pendiente de confirmación por la organización.",
+        "Fuente oficial: https://www.europeanfilmawards.eu/awards-ceremony/"
+      ]
+    },
+    {
+      "id": "film-independent-spirit-awards-2027",
+      "title": "42nd Film Independent Spirit Awards 2027 — Ceremonia",
+      "date": "2027-03-06",
+      "start_local": "17:00",
+      "tz_local": "America/New_York",
+      "duration_minutes": 180,
+      "location": "Hollywood Palladium, Los Angeles, California, USA",
+      "broadcast": {
+        "tv": [],
+        "streaming": [
+          "Film Independent — YouTube (en vivo)"
+        ]
+      },
+      "event_url": "https://www.filmindependent.org/blog/here-are-the-2027-film-independent-spirit-awards-nominees/",
+      "notes": [
+        "Transmisión en vivo confirmada para las 17:00 ET (19:00 en Argentina, UTC-3). Conducen Kate Berlant y John Early.",
+        "Fuente oficial: https://www.filmindependent.org/blog/here-are-the-2027-film-independent-spirit-awards-nominees/"
       ]
     }
   ]
