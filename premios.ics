@@ -618,8 +618,9 @@ DESCRIPTION:Canal/Streaming: CBS\nFuente (evento): https://www.paramountpre
  98-star-studded-specials-take-center-stage-this-november-and-december-on-c
  bs\nCelebración musical de Año Nuevo desde Nashville\, con transmisión 
  en vivo por CBS.\nArtistas anunciados: HARDY\, Little Big Town y The Red C
- lay Strays\, entre otros.\nLa señal tiene dos bloques anunciados: 20:00
- –22:00 y 22:30–01:05 ET.\nHora Argentina: 31/12 22:00 (UTC-3)
+ lay Strays\, entre otros.\nCBS confirmó dos bloques: 20:00–22:00 y 22:3
+ 0–01:05 ET. En Argentina (UTC-3): 22:00–00:00 y 00:30–03:05 del 1 de
+  enero.\nHora Argentina: 31/12 22:00 (UTC-3)
 DTSTART;TZID=America/Argentina/Buenos_Aires:20261231T220000
 END:VEVENT
 BEGIN:VEVENT
