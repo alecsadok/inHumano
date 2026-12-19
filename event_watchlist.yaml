@@ -887,3 +887,48 @@ watchlist:
     sources:
       - type: official_livestream_and_schedule
         url: "https://www.filmindependent.org/blog/here-are-the-2027-film-independent-spirit-awards-nominees/"
+
+  - id: golden_eve
+    name: "Golden Eve: The Golden Globes Honor Melissa McCarthy & Sylvester Stallone"
+    kind: live_awards_special
+    status: active
+    sources:
+      - type: official_event_and_presenters
+        url: "https://goldenglobes.com/articles/golden-globes-announces-golden-eve-presenters-and-special-appearances-including-al-pacino-carol-burnett-octavia-spencer-samuel-l-jackson-and-more/"
+      - type: official_broadcast
+        url: "https://www.paramountpressexpress.com/cbs-entertainment/shows/golden-eve-the-golden-globes-honor-melissa-mccarthy-sylvester-stallone/releases/?view=113694-the-golden-globes-to-honor-melissa-mccarthy-with-the-2027-carol-burnett-award"
+
+  - id: kennedy_center_honors
+    name: "Kennedy Center Honors"
+    kind: live_awards_telecast
+    status: active
+    sources:
+      - type: official_broadcast_and_honorees
+        url: "https://www.paramountpressexpress.com/cbs-entertainment/shows/the-49th-annual-kennedy-center-honors/releases/?view=113629-the-49th-annual-kennedy-center-honors-will-broadcast-sunday-dec-27-on-cbs-and-stream-on-paramount"
+
+  - id: dga_awards
+    name: "Directors Guild of America Awards"
+    kind: awards
+    status: active
+    requires_edition_broadcast_confirmation: true
+    sources:
+      - type: official_2027_schedule
+        url: "https://www.dga.org/awards/annual"
+
+  - id: pga_awards
+    name: "Producers Guild of America Awards"
+    kind: awards
+    status: active
+    requires_edition_broadcast_confirmation: true
+    sources:
+      - type: official_2027_schedule
+        url: "https://producersguild.org/awards/pga-awards/38th-annual-2027/"
+
+  - id: tomorrowland_thailand
+    name: "Tomorrowland Thailand"
+    kind: festival
+    status: active
+    requires_edition_broadcast_confirmation: true
+    sources:
+      - type: official_2027_dates
+        url: "https://www.tomorrowland.com/"
