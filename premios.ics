@@ -1080,9 +1080,9 @@ DESCRIPTION:Canal/Streaming: ABC / Disney+ y Hulu (estreno en streaming el
  entos culturales más destacados de 2026.\nABC confirmó la emisión el mi
  ércoles 30 de diciembre\, de 21:00 a 23:00 ET (23:00 a 01:00 en Argentina
  \, UTC-3). Disney+ y Hulu anunciaron el estreno en streaming para el 31 de
-  diciembre.\nHora Argentina: 30/12 23:00–31/12 01:00 (UTC-3)
-DTSTART;TZID=America/Argentina/Buenos_Aires:20261230T230000
-DTEND;TZID=America/Argentina/Buenos_Aires:20261231T010000
+  diciembre.\nHora Argentina: 30/12 22:00–31/12 00:00 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261230T220000
+DTEND;TZID=America/Argentina/Buenos_Aires:20261231T000000
 END:VEVENT
 BEGIN:VEVENT
 UID:nbc100-countdown-2026@inhumano.github.io
@@ -1297,5 +1297,59 @@ DESCRIPTION:Canal/Streaming: Film Independent — YouTube (en vivo)\nHora A
  027-film-independent-spirit-awards-nominees/
 DTSTART;TZID=America/Argentina/Buenos_Aires:20270306T190000
 DTEND;TZID=America/Argentina/Buenos_Aires:20270306T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:golden-eve-2027@inhumano.github.io
+DTSTAMP:20261219T203000Z
+SUMMARY:Golden Eve: The Golden Globes Honor Melissa McCarthy & Sylvester St
+ allone
+LOCATION:Estados Unidos
+DESCRIPTION:Canal/Streaming: CBS / Paramount+ (Premium)\nPremios especiales
+ : 2027 Carol Burnett Award — Melissa McCarthy\; 2027 Cecil B. DeMille Aw
+ ard — Sylvester Stallone\nPresentadores confirmados: Al Pacino\; Anthony
+  Ippolito\; Ben Falcone\; Clive Owen\; Henry Winkler\; Kathryn Hahn\; Octa
+ via Spencer\; Samuel L. Jackson\; Talia Shire\; Carol Burnett\nFuente (eve
+ nto): https://goldenglobes.com/articles/golden-globes-announces-golden-eve
+ -presenters-and-special-appearances-including-al-pacino-carol-burnett-octa
+ via-spencer-samuel-l-jackson-and-more/\nFuente (transmisión): https://www
+ .paramountpressexpress.com/cbs-entertainment/shows/golden-eve-the-golden-g
+ lobes-honor-melissa-mccarthy-sylvester-stallone/releases/?view=113694-the-
+ golden-globes-to-honor-melissa-mccarthy-with-the-2027-carol-burnett-award\
+ nEspecial de homenaje a las trayectorias de Melissa McCarthy y Sylvester S
+ tallone.\nHora Argentina: 05/01 22:00 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20270105T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:kennedy-center-honors-2026@inhumano.github.io
+DTSTAMP:20261219T203000Z
+SUMMARY:The 49th Annual Kennedy Center Honors
+LOCATION:Washington\, D.C.\, Estados Unidos
+DESCRIPTION:Canal/Streaming: CBS / Paramount+ (Premium\, transmisión en vi
+ vo)\nPremios especiales: Kennedy Center Honors por trayectoria artística 
+ — Paul Anka\; David Foster\; Andy Garcia\; David Mamet\; Barbara Mandrel
+ l\nFuente (evento): https://www.paramountpressexpress.com/cbs-entertainmen
+ t/shows/the-49th-annual-kennedy-center-honors/releases/?view=113629-the-49
+ th-annual-kennedy-center-honors-will-broadcast-sunday-dec-27-on-cbs-and-st
+ ream-on-paramount\nFuente (grilla): https://www.tvpassport.com/tv-listings
+ /stations/cbs-eastern-hd/33725/2026-12-27\nLa ceremonia televisiva reconoc
+ e los logros de cinco artistas en las artes escénicas.\nHora Argentina: 2
+ 7/12 22:30–28/12 00:30 (UTC-3)
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261227T223000
+DTEND;TZID=America/Argentina/Buenos_Aires:20261228T003000
+END:VEVENT
+BEGIN:VEVENT
+UID:golden-globes-nominations-2027@inhumano.github.io
+DTSTAMP:20261219T203000Z
+SUMMARY:84th Annual Golden Globes 2027 — Anuncio de nominaciones
+LOCATION:Beverly Hills\, California\, Estados Unidos
+DESCRIPTION:Canal/Streaming: CBS News / CBS Mornings (bloque de categorías
+  exclusivas desde las 08:15 ET) / CBSNews.com / CBS News App / CBS News Yo
+ uTube / CBS News TikTok / Golden Globes TikTok\nPresentadores confirmados:
+  Cara Delevingne\; Mike Colter\nFuente (evento): https://goldenglobes.com/
+ articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-catego
+ ries-for-the-84th-annual-golden-globes/\nAnuncio en directo de las 28 cate
+ gorías desde las 07:55 ET (09:55 en Argentina\, UTC-3)\; 11 categorías a
+ dicionales se revelaron desde las 08:15 ET en CBS Mornings.
+DTSTART;TZID=America/Argentina/Buenos_Aires:20261207T095500
 END:VEVENT
 END:VCALENDAR
