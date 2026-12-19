@@ -1,7 +1,7 @@
 {
   "calendar_year": 2027,
   "timezone": "America/Argentina/Buenos_Aires",
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-19",
   "events": [
     {
       "id": "critics-choice-2026",
@@ -1069,7 +1069,7 @@
       "notes": [
         "Celebración musical de Año Nuevo desde Nashville, con transmisión en vivo por CBS.",
         "Artistas anunciados: HARDY, Little Big Town y The Red Clay Strays, entre otros.",
-        "La señal tiene dos bloques anunciados: 20:00–22:00 y 22:30–01:05 ET."
+        "CBS confirmó dos bloques: 20:00–22:00 y 22:30–01:05 ET. En Argentina (UTC-3): 22:00–00:00 y 00:30–03:05 del 1 de enero."
       ]
     },
     {
@@ -1115,7 +1115,13 @@
       ],
       "notes": [
         "Transmisión en vivo 19:00–22:00 ET / 21:00–00:00 Argentina (UTC-3)."
-      ]
+      ],
+      "top_nominated": [
+        "The Odyssey (19)",
+        "East of Eden (6)",
+        "The Diplomat (6)"
+      ],
+      "nomination_source_url": "https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/"
     },
     {
       "id": "golden-globes-2027",
@@ -1139,7 +1145,19 @@
       ],
       "notes": [
         "Transmisión en vivo 19:30–22:30 ET / 21:30–00:30 Argentina (UTC-3)."
-      ]
+      ],
+      "top_nominated": [
+        "The Odyssey (9)",
+        "The Invite (7)",
+        "La Bola Negra (7)",
+        "The Debut (6)",
+        "Beef (5)",
+        "The Diplomat (4)",
+        "East of Eden (4)",
+        "DTF St. Louis (4)"
+      ],
+      "nomination_source_url": "https://goldenglobes.com/nominations/2027/",
+      "event_extra_source": "https://www.screendaily.com/news/the-odyssey-leads-2027-golden-globe-nominations-followed-by-the-invite-la-bola-negra/5223131.article"
     },
     {
       "id": "grammys-2027",
@@ -2027,7 +2045,7 @@
       "id": "the-year-2026-abc-special",
       "title": "The Year: 2026 — Especial de fin de año",
       "date": "2026-12-30",
-      "start_local": "21:00",
+      "start_local": "20:00",
       "duration_minutes": 120,
       "tz_local": "America/New_York",
       "location": "Estados Unidos",
@@ -2042,7 +2060,7 @@
       "event_url": "https://abc.com/news/991c57c5-6bf2-40ee-bcca-62ee975adbaa/category/1138628",
       "notes": [
         "Especial anual de ABC News con Robin Roberts, corresponsales, conductores e invitados que repasa las noticias y los momentos culturales más destacados de 2026.",
-        "ABC confirmó la emisión el miércoles 30 de diciembre, de 21:00 a 23:00 ET (23:00 a 01:00 en Argentina, UTC-3). Disney+ y Hulu anunciaron el estreno en streaming para el 31 de diciembre."
+        "ABC confirmó la emisión el miércoles 30 de diciembre, de 20:00 a 22:00 ET (22:00 a 00:00 en Argentina, UTC-3). Disney+ y Hulu lo estrenan en streaming al día siguiente."
       ]
     },
     {
@@ -2355,6 +2373,96 @@
         "Transmisión en vivo confirmada para las 17:00 ET (19:00 en Argentina, UTC-3). Conducen Kate Berlant y John Early.",
         "Fuente oficial: https://www.filmindependent.org/blog/here-are-the-2027-film-independent-spirit-awards-nominees/"
       ]
+    },
+    {
+      "id": "golden-eve-2027",
+      "title": "Golden Eve: The Golden Globes Honor Melissa McCarthy & Sylvester Stallone",
+      "date": "2027-01-05",
+      "start_local": "20:00",
+      "tz_local": "America/New_York",
+      "location": "Estados Unidos",
+      "broadcast": {
+        "tv": [
+          "CBS"
+        ],
+        "streaming": [
+          "Paramount+ (Premium)"
+        ]
+      },
+      "event_url": "https://goldenglobes.com/articles/golden-globes-announces-golden-eve-presenters-and-special-appearances-including-al-pacino-carol-burnett-octavia-spencer-samuel-l-jackson-and-more/",
+      "special_awards": [
+        "2027 Carol Burnett Award — Melissa McCarthy",
+        "2027 Cecil B. DeMille Award — Sylvester Stallone"
+      ],
+      "confirmed_presenters": [
+        "Al Pacino",
+        "Anthony Ippolito",
+        "Ben Falcone",
+        "Clive Owen",
+        "Henry Winkler",
+        "Kathryn Hahn",
+        "Octavia Spencer",
+        "Samuel L. Jackson",
+        "Talia Shire",
+        "Carol Burnett"
+      ],
+      "notes": [
+        "Especial televisivo de homenaje a las trayectorias de Melissa McCarthy y Sylvester Stallone.",
+        "Emisión confirmada el martes 5 de enero a las 20:00 ET (22:00 en Argentina, UTC-3). No se publicó duración oficial."
+      ],
+      "event_extra_source": "https://www.paramountpressexpress.com/cbs-entertainment/shows/golden-eve-the-golden-globes-honor-melissa-mccarthy-sylvester-stallone/releases/?view=113694-the-golden-globes-to-honor-melissa-mccarthy-with-the-2027-carol-burnett-award"
+    },
+    {
+      "id": "kennedy-center-honors-2026",
+      "title": "The 49th Annual Kennedy Center Honors",
+      "date": "2026-12-27",
+      "start_local": "20:30",
+      "tz_local": "America/New_York",
+      "duration_minutes": 120,
+      "location": "Washington, D.C., Estados Unidos",
+      "broadcast": {
+        "tv": [
+          "CBS"
+        ],
+        "streaming": [
+          "Paramount+ (Premium, transmisión en vivo)"
+        ]
+      },
+      "event_url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/the-49th-annual-kennedy-center-honors/releases/?view=113629-the-49th-annual-kennedy-center-honors-will-broadcast-sunday-dec-27-on-cbs-and-stream-on-paramount",
+      "special_awards": [
+        "Kennedy Center Honors por trayectoria artística — Paul Anka; David Foster; Andy Garcia; David Mamet; Barbara Mandrell"
+      ],
+      "notes": [
+        "La ceremonia televisiva reconoce los logros de cinco artistas en las artes escénicas.",
+        "Emisión confirmada por CBS el domingo 27 de diciembre, de 20:30 a 22:30 ET (22:30–00:30 del 28 de diciembre en Argentina, UTC-3)."
+      ],
+      "broadcast_source_url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/the-49th-annual-kennedy-center-honors/releases/?view=113629-the-49th-annual-kennedy-center-honors-will-broadcast-sunday-dec-27-on-cbs-and-stream-on-paramount"
+    },
+    {
+      "id": "golden-globes-nominations-2027",
+      "title": "84th Annual Golden Globes 2027 — Anuncio de nominaciones",
+      "date": "2026-12-07",
+      "start_local": "07:55",
+      "tz_local": "America/New_York",
+      "location": "Beverly Hilton, Beverly Hills, California, Estados Unidos",
+      "broadcast": {
+        "tv": [
+          "CBS News / CBS Mornings (bloque de categorías exclusivas desde las 08:15 ET)"
+        ],
+        "streaming": [
+          "CBSNews.com/GoldenGlobes",
+          "CBS News App",
+          "CBS News YouTube",
+          "CBS News TikTok",
+          "Golden Globes TikTok"
+        ]
+      },
+      "event_url": "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
+      "notes": [
+        "Anuncio en directo de las 28 categorías: comienzo a las 07:55 ET (09:55 en Argentina, UTC-3); 11 categorías adicionales se revelaron desde las 08:15 ET en CBS Mornings.",
+        "Presentadores confirmados: Cara Delevingne y Mike Colter."
+      ],
+      "broadcast_source_url": "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/"
     }
   ]
 }
